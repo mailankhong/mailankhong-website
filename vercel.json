@@ -71,6 +71,31 @@
       "source": "/ai-search-test-log/",
       "destination": "/ai-search-test-log",
       "permanent": true
+    },
+    {
+      "source": "/get-cited-by-chatgpt/",
+      "destination": "/get-cited-by-chatgpt",
+      "permanent": true
+    },
+    {
+      "source": "/content-pillars/",
+      "destination": "/content-pillars",
+      "permanent": true
+    },
+    {
+      "source": "/content-matrix/",
+      "destination": "/content-matrix",
+      "permanent": true
+    },
+    {
+      "source": "/write-a-linkedin-post/",
+      "destination": "/write-a-linkedin-post",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-post-formats/",
+      "destination": "/linkedin-post-formats",
+      "permanent": true
     }
   ],
   "headers": [
