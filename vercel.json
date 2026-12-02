@@ -96,6 +96,11 @@
       "source": "/linkedin-post-formats/",
       "destination": "/linkedin-post-formats",
       "permanent": true
+    },
+    {
+      "source": "/content-distribution-strategy/",
+      "destination": "/content-distribution-strategy",
+      "permanent": true
     }
   ],
   "headers": [
