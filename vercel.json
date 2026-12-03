@@ -101,6 +101,16 @@
       "source": "/content-distribution-strategy/",
       "destination": "/content-distribution-strategy",
       "permanent": true
+    },
+    {
+      "source": "/linkedin-impressions/",
+      "destination": "/linkedin-impressions",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-thought-leader-ads/",
+      "destination": "/linkedin-thought-leader-ads",
+      "permanent": true
     }
   ],
   "headers": [
