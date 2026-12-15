@@ -111,26 +111,6 @@
       "source": "/linkedin-thought-leader-ads/",
       "destination": "/linkedin-thought-leader-ads",
       "permanent": true
-    },
-    {
-      "source": "/what-is-ai-slop/",
-      "destination": "/what-is-ai-slop",
-      "permanent": true
-    },
-    {
-      "source": "/linkedin-post-image-size/",
-      "destination": "/linkedin-post-image-size",
-      "permanent": true
-    },
-    {
-      "source": "/interest-media/",
-      "destination": "/interest-media",
-      "permanent": true
-    },
-    {
-      "source": "/linkedin-profile-optimization/",
-      "destination": "/linkedin-profile-optimization",
-      "permanent": true
     }
   ],
   "headers": [
