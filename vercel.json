@@ -131,26 +131,6 @@
       "source": "/linkedin-profile-optimization/",
       "destination": "/linkedin-profile-optimization",
       "permanent": true
-    },
-    {
-      "source": "/b2b-copywriting/",
-      "destination": "/b2b-copywriting",
-      "permanent": true
-    },
-    {
-      "source": "/newsjacking/",
-      "destination": "/newsjacking",
-      "permanent": true
-    },
-    {
-      "source": "/content-is-king/",
-      "destination": "/content-is-king",
-      "permanent": true
-    },
-    {
-      "source": "/ai-detectors/",
-      "destination": "/ai-detectors",
-      "permanent": true
     }
   ],
   "headers": [
