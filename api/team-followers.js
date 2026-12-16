@@ -12,30 +12,33 @@ function snapshot(data) {
   if (!data || typeof data !== 'object') throw new Error('not an object');
   const u = data.updates;
   if (!u || u.stale !== false) throw new Error('the leaderboard marks its data stale');
-  if (Array.isArray(u.staleMembers) && u.staleMembers.length) throw new Error('members with stale counts');
+  if (!Array.isArray(u.staleMembers) || u.staleMembers.length !== 0) throw new Error('members with stale counts');
   const entries = data.entries;
   if (!Array.isArray(entries) || entries.length === 0) throw new Error('no members');
-  const members = {};
+  const members = Object.create(null);
+  const seen = new Set();
   let followers = 0;
   for (const e of entries) {
     const user = e && e.username;
     const n = e && e.currentFollowers;
-    if (typeof user !== 'string' || !user || Object.prototype.hasOwnProperty.call(members, user)) {
+    if (typeof user !== 'string' || !user || seen.has(user) || user === '__proto__') {
       throw new Error('a missing or repeated username');
     }
     if (typeof n !== 'number' || !Number.isSafeInteger(n) || n <= 0) throw new Error('a member without a follower count');
+    seen.add(user);
     members[user] = n;
     followers += n;
   }
   // the leaderboard's own team total must agree with its member rows, or the list is not complete
   const total = data.metrics && data.metrics.teamFollowers;
-  if (total !== followers) throw new Error('member rows and team total disagree');
-  return { team: { followers, profiles: entries.length }, members, source: 'leaderboard.frontal.so' };
+  if (!Number.isSafeInteger(followers) || total !== followers) throw new Error('member rows and team total disagree');
+  return { team: { followers, profiles: entries.length }, members: { ...members }, source: 'leaderboard.frontal.so' };
 }
 
 export default async function handler(req, res) {
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.setHeader('Allow', 'GET, HEAD');
+    res.setHeader('Cache-Control', 'no-store');
     return res.status(405).json({ error: 'GET only' });
   }
   try {
