@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="canonical" href="https://www.mailankhong.com/ai-detectors" />
+<title>Do AI detectors work? What the tests say | Mai-Lan Khong</title>
+<meta name="description" content="Do AI detectors work? What published accuracy tests, OpenAI, Turnitin and the FTC say about AI detectors, why they flag human writing, and how to use one." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.mailankhong.com/ai-detectors" />
+<meta property="og:title" content="Do AI detectors work? What the tests say | Mai-Lan Khong" />
+<meta property="og:description" content="Do AI detectors work? What published accuracy tests, OpenAI, Turnitin and the FTC say about AI detectors, why they flag human writing, and how to use one." />
+<meta property="og:image" content="https://www.mailankhong.com/assets/articles/ai-detectors/cover.jpg" />
+<meta property="og:image:width" content="1536" />
+<meta property="og:image:height" content="800" />
+<meta property="og:image:alt" content="A magnifying glass on a blank sheet of paper, beside a hand mirror." />
+<meta property="article:published_time" content="2026-12-16" />
+<meta property="article:modified_time" content="2026-12-16" />
+<meta property="article:author" content="https://www.mailankhong.com/about-me" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.mailankhong.com/ai-detectors#webpage",
+      "url": "https://www.mailankhong.com/ai-detectors",
+      "name": "Do AI detectors work? What the tests say | Mai-Lan Khong",
+      "description": "Do AI detectors work? What published accuracy tests, OpenAI, Turnitin and the FTC say about AI detectors, why they flag human writing, and how to use one.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.mailankhong.com/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.mailankhong.com/assets/articles/ai-detectors/cover.webp"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.mailankhong.com/ai-detectors#article",
+      "headline": "Do AI detectors work? What the tests and the vendors say",
+      "description": "Do AI detectors work? What published accuracy tests, OpenAI, Turnitin and the FTC say about AI detectors, why they flag human writing, and how to use one.",
+      "url": "https://www.mailankhong.com/ai-detectors",
+      "mainEntityOfPage": {
+        "@id": "https://www.mailankhong.com/ai-detectors#webpage"
+      },
+      "image": "https://www.mailankhong.com/assets/articles/ai-detectors/cover.webp",
+      "inLanguage": "en",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "author": {
+        "@id": "https://www.mailankhong.com/#person"
+      },
+      "publisher": {
+        "@id": "https://www.mailankhong.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.mailankhong.com/#person",
+      "name": "Mai-Lan Khong",
+      "url": "https://www.mailankhong.com/",
+      "image": "https://www.mailankhong.com/brand_assets/mailan%20-%20about%20me.webp",
+      "description": "Mai-Lan Khong is a content engineer and a published author. She builds AI content systems for B2B teams who want content to feed their pipeline.",
+      "jobTitle": [
+        "Content engineer",
+        "Content Lead"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Frontal",
+        "url": "https://frontal.so"
+      },
+      "knowsAbout": [
+        "AI content systems",
+        "Content to drive B2B pipeline",
+        "LinkedIn programs for teams"
+      ],
+      "homeLocation": {
+        "@type": "Country",
+        "name": "Spain"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/mai-lan-khong/",
+        "https://www.linkedin.com/company/mai-lan-khong"
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="brand_assets/Mailankhong%20Logo%20(4).png">
+<link rel="apple-touch-icon" href="brand_assets/Mailankhong%20Logo%20(4).png">
+<link rel="preload" href="assets/fonts/playfair-display/playfair-display-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/dm-sans/dm-sans-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/fonts/fonts.css" />
+<link rel="stylesheet" href="assets/css/glass-tokens.css" />
+<link rel="stylesheet" href="assets/css/site.css" />
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e324bff9-3bcf-4ca0-aa69-cb8bfadd3929" data-domains="www.mailankhong.com"></script>
+<style>
+  /* ---- topic pages: one reading column in the homepage's style ---- */
+  .topic-hero{ padding:74px 0 52px; }
+  .topic-hero h1{ font-size:clamp(38px,5.2vw,64px); line-height:1.03; letter-spacing:-0.02em; max-width:21ch; margin:14px 0 18px; }
+  .byline{ font-size:13.5px; color:var(--meta); margin-bottom:28px; }
+  .byline a{ color:var(--ink2); text-underline-offset:3px; }
+  .topic-hero .lead{ max-width:60ch; font-size:clamp(17px,1.6vw,20px); line-height:1.6; color:var(--ink); margin-bottom:16px; }
+  .topic-hero .lead-2{ max-width:66ch; font-size:16.5px; line-height:1.72; margin-bottom:30px; }
+  .article{ max-width:70ch; }
+  .article h2{ font-size:clamp(26px,3vw,36px); margin:72px 0 18px; scroll-margin-top:84px; }
+  .article h2:first-child{ margin-top:0; }
+  .article h3{ font-size:clamp(19px,1.9vw,23px); margin:40px 0 12px; scroll-margin-top:84px; }
+  .article p{ font-size:16.5px; line-height:1.74; margin-bottom:16px; }
+  .article ul, .article ol{ margin:0 0 20px; padding-left:1.35em; }
+  .article li{ font-size:16.5px; line-height:1.7; color:var(--body); margin-bottom:10px; padding-left:4px; }
+  .article li::marker{ color:var(--acc); font-weight:600; }
+  .article a, .cta-band p a{ color:var(--acc); text-underline-offset:3px; }
+  .article a:hover{ text-decoration-thickness:2px; }
+  .article a:focus-visible, .byline a:focus-visible, .cta-band p a:focus-visible{ outline:2px solid var(--acc); outline-offset:2px; border-radius:3px; }
+  .quote{ margin:28px 0; padding:26px 30px; border-radius:20px; }
+  .quote blockquote{ margin:0; font-family:'Playfair Display',Georgia,serif; font-size:clamp(19px,2vw,24px); line-height:1.38; color:var(--ink); }
+  .quote figcaption{ margin-top:14px; font-size:13px; color:var(--meta); }
+  .quote figcaption a{ font-weight:600; }
+  .tbl{ margin:26px 0 30px; padding:4px 0; border-radius:18px; }
+  .tbl table{ width:100%; border-collapse:collapse; }
+  .tbl th{ text-align:left; font-family:'DM Sans',sans-serif; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:var(--meta); padding:14px 20px 12px; border-bottom:1px solid var(--hair); }
+  .tbl td{ padding:15px 20px; vertical-align:top; font-size:15px; line-height:1.62; color:var(--body); border-bottom:1px solid var(--hair); }
+  .tbl tr:last-child td{ border-bottom:none; }
+  .tbl td:first-child{ color:var(--ink); font-weight:600; width:32%; }
+  .flow{ display:flex; flex-wrap:wrap; gap:8px; margin:22px 0 26px !important; list-style:none; padding:0 !important; }
+  .flow li{ flex:1 1 0; min-width:92px; margin:0; padding:13px 10px; border-radius:12px; text-align:center; font-size:13.5px; font-weight:600; color:var(--ink2);
+    background:rgba(255,255,255,0.5); border:1px solid var(--glass-bd); }
+  .flow li::marker{ content:none; }
+  .flow li.ai{ background:rgba(201,188,236,0.3); border-color:rgba(110,86,207,0.35); color:var(--acc); }
+  .next{ list-style:none; padding:0 !important; display:grid; gap:12px; margin-top:22px !important; }
+  .next li{ padding:18px 22px; margin:0; border-radius:16px; font-size:15.5px; }
+  .next li::marker{ content:none; }
+  .btn svg{ width:1em; height:1em; flex:none; }
+  .foot-grid .foot-tag a{ color:var(--ink2); text-underline-offset:3px; }
+  @media (max-width:880px){ .flow li{ flex:1 1 28%; } .article h2{ margin-top:56px; } }
+  @media (max-width:560px){
+    .quote{ padding:22px 22px; }
+    .tbl thead{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+    .tbl tr{ display:block; padding:14px 20px; border-bottom:1px solid var(--hair); }
+    .tbl tr:last-child{ border-bottom:none; }
+    .tbl td{ display:block; padding:0; border:none; width:auto !important; }
+    .tbl td + td{ margin-top:6px; }
+    .tbl td[data-label]::before{ content:attr(data-label); display:block; font-size:10.5px; font-weight:600; letter-spacing:1.1px; text-transform:uppercase; color:var(--meta); margin-bottom:2px; }
+  }
+
+  /* ---- pictures (27 Oct 2026): the cover after the hero, her visuals after their section ---- */
+  .article .cover{ margin:0 0 56px; }
+  .article .cover + h2{ margin-top:0; }
+  .article .cover img, .article .picture img{ display:block; width:100%; height:auto; border-radius:18px; }
+  .article .picture{ margin:30px 0 34px; }
+  .article .picture figcaption{ margin-top:12px; font-size:13px; color:var(--meta); }
+  .article .picture figcaption a{ font-weight:600; }
+</style>
+</head>
+<body class="frontal-dark">
+
+<div class="bg" aria-hidden="true">
+  <div class="mesh"></div><div class="grid"></div><div class="spot"></div><div class="grain"></div><div class="vig"></div>
+</div>
+
+<!-- ===== NAV ===== -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="/" class="brand-lock" aria-label="Mai-Lan Khong, home"><span class="mlk-mark"><span class="mlk-init">MLK</span><span class="mlk-word">Mai-Lan Khong</span></span></a>
+    <nav class="nav-links">
+      <a href="/#build">What I build</a>
+      <a href="/#proof">Proof</a>
+      <a href="/about-me">About</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener" class="btn btn-solid" data-umami-event="Connect on LinkedIn" data-umami-event-place="nav">Connect on LinkedIn <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<article>
+<!-- ===== HERO ===== -->
+<section class="hero topic-hero">
+  <div class="wrap">
+    <span class="eyebrow">AI content</span>
+    <h1>Do AI detectors work? What the tests and the vendors say</h1>
+    <p class="byline"><a href="/about-me" rel="author">Mai-Lan Khong</a>, content engineer. Published <time datetime="2026-12-16">16 December 2026</time></p>
+    <p class="lead"><a href="https://www.linkedin.com/posts/mai-lan-khong_i-ran-my-own-writing-through-an-ai-detector-activity-7424820045404524544-nWMl" target="_blank" rel="noopener" data-post="2026-02-04">I ran my own writing</a> through an AI detector and posted what happened: "It flagged 22% as AI-generated 🙃" "Plot twist: I wrote every word." So, do AI detectors work? In the tests on this page, not well enough to tell you who wrote a text.</p>
+    <p class="lead-2">A detector judges the words on the page and can't see how they got there. So it can flag a person's careful writing and pass an AI draft that someone edited. The published tests and the detector makers' own statements show both errors.</p>
+    <p class="lead-2">At Frontal, I'm the Content Lead and run Content Engineering, the AI content systems we build for B2B teams. I write in English as a non-native speaker, and I've published two books <a href="/about-me">in Vietnamese</a>.</p>
+    <p class="lead-2">This page goes through the tests and the makers' statements one source at a time, so you can check each number yourself. You won't find a ranking of tools here.</p>
+    <div class="hero-actions">
+        <a href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener" class="btn btn-solid" data-umami-event="Connect on LinkedIn" data-umami-event-place="hero">Connect on LinkedIn <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+        <a href="mailto:mailankhong.biz@gmail.com" class="btn btn-ghost" data-umami-event="Email" data-umami-event-place="hero">Email me</a>
+      </div>
+  </div>
+</section>
+
+<!-- ===== ARTICLE ===== -->
+<section class="sec">
+  <div class="wrap">
+    <div class="article">
+      <figure class="cover">
+        <img src="assets/articles/ai-detectors/cover.webp" alt="A magnifying glass on a blank sheet of paper, beside a hand mirror." width="1536" height="800" loading="lazy" decoding="async" />
+      </figure>
+
+      <h2 id="key-takeaways">Key takeaways</h2>
+
+      <ul>
+        <li>The published tests found AI detectors not reliable enough to decide who wrote a text. In a 2023 journal test of 14 detection tools by Weber-Wulff and colleagues, none reached 80% accuracy.</li>
+        <li>They flag human writing too. In a Stanford study of seven detectors, the average false positive rate on essays by non-native English writers was 61.3%.</li>
+        <li>The companies say it themselves: OpenAI withdrew its own classifier for its "low rate of accuracy", and Turnitin says its score shouldn't be the sole basis for action against a student.</li>
+        <li>A detector score can point you to sentences worth rereading. It can't tell you whether the writing is yours or whether it's any good.</li>
+      </ul>
+
+      <h2 id="do-ai-detectors-work">Do AI detectors work?</h2>
+
+      <p>AI detectors don't work well enough to prove that a person used AI. They pick up some AI text, miss a lot of it, and flag some human writing as AI. The size of each error changes from tool to tool and from text to text.</p>
+
+      <p>Independent researchers have tested the tools on texts whose authors they knew. OpenAI withdrew its own detector. And Turnitin, which makes a detector for schools, warns against treating its score as proof. The main tests date from 2023, and tools change. Read their numbers as a warning about how detectors fail, since today's version of a tool may score differently.</p>
+
+      <p>The table below sorts the main findings by where a detector goes wrong, with the source for each.</p>
+
+      <div class="tbl card"><table>
+      <thead><tr><th scope="col">Where it goes wrong</th><th scope="col">What was found</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+      <tr><td>AI text read as human</td><td data-label="What was found">In a test of 14 tools, detection leaned toward calling text human-written; OpenAI's classifier caught 26% of AI-written text</td><td data-label="Source">Weber-Wulff et al. (2023); OpenAI (2023)</td></tr>
+      <tr><td>Human text read as AI</td><td data-label="What was found">Across 7 detectors, the average false positive rate on essays by non-native English writers was 61.3%; OpenAI's classifier labeled human text AI 9% of the time</td><td data-label="Source">Liang et al. (2023); OpenAI (2023)</td></tr>
+      <tr><td>Edited AI text</td><td data-label="What was found">Manual edits and paraphrasing tools lowered detection</td><td data-label="Source">Weber-Wulff et al. (2023)</td></tr>
+      <tr><td>Machine-translated human text</td><td data-label="What was found">The risk of false positives rose "dramatically"</td><td data-label="Source">Weber-Wulff et al. (2023)</td></tr>
+      <tr><td>Short texts</td><td data-label="What was found">OpenAI's classifier was "very unreliable" below 1,000 characters</td><td data-label="Source">OpenAI (2023)</td></tr>
+      <tr><td>Low scores</td><td data-label="What was found">Turnitin found more false positives on its scores between 0 and 19</td><td data-label="Source">Turnitin's AI Writing Report guide</td></tr>
+      </tbody></table></div>
+
+      <p>Taken together, the rows show why a score from any of these tools is a guess about a text, not a finding about a person.</p>
+
+      <h2 id="what-does-an-ai-content-detector-do">What does an AI content detector do?</h2>
+
+      <p>An AI content detector is software that estimates whether a text was written by a person or produced by a language model. You paste in the text, and it returns a label or a percentage.</p>
+
+      <p>Many detectors look at how predictable the words are. The Liang study explains the measure behind this, called text perplexity: "If a generative language model can predict the next word easily, the text perplexity is low." Text with low perplexity looks more machine-like to a detector, because a language model tends to pick likely words.</p>
+
+      <p>Plain, simple and careful human writing can be easy to predict too. A detector reads the pattern of the words and has no record of how they got onto the page.</p>
+
+      <p>The percentage is easy to misread. In Turnitin's report, it's the share of a document's prose sentences that its model determines could be AI-generated. So the score measures part of the text. It isn't the chance that AI wrote the piece.</p>
+
+      <p>An AI content detector also isn't the same thing as the AI answer engines your buyers use. Those read pages to answer questions and may <a href="/get-cited-by-chatgpt">cite your page</a> as a source. A detector only judges the text you give it.</p>
+
+      <h2 id="are-ai-detectors-accurate">Are AI detectors accurate?</h2>
+
+      <p>In the published tests, AI detectors weren't accurate enough to rely on. An independent test, published in the <a href="https://edintegrity.biomedcentral.com/articles/10.1007/s40979-023-00146-z" target="_blank" rel="noopener">International Journal for Educational Integrity</a> in 2023, ran 14 tools on English documents written by people or by AI, including machine-translated, hand-edited and paraphrased versions, and found them "neither accurate nor reliable." All of them scored below 80% accuracy, and only 5 scored over 70%.</p>
+
+      <p>The same team, led by Debora Weber-Wulff, found the errors lean one way. "The detection tools present a main bias towards classifying the output as human-written rather than detecting AI-generated content." So the tools tended to let AI text through as human.</p>
+
+      <p>The tools also flagged people. Six of the 14 tools produced false positives, labeling human writing as AI. The authors found that the risk rose sharply when a human text had gone through machine translation.</p>
+
+      <p>OpenAI measured both errors in its own classifier. On its challenge set of English texts, its classifier correctly labeled 26% of AI-written text as "likely AI-written." It labeled human-written text as AI-written 9% of the time. So in that test, it missed about three in four AI texts and still flagged some people.</p>
+
+      <p>Length mattered for OpenAI's tool as well. OpenAI wrote that its classifier was "very unreliable on short texts (below 1,000 characters)." Check how long a text is before you read anything into its score, because <a href="/write-a-linkedin-post">a LinkedIn post</a> can fall well under that line.</p>
+
+      <h2 id="why-did-openai-shut-down-its-own-ai-detector">Why did OpenAI shut down its own AI detector?</h2>
+
+      <p>OpenAI shut down its AI classifier because it wasn't accurate enough. The company launched it on January 31, 2023, and its note on the same page now reads: "As of July 20, 2023, the AI classifier is no longer available due to its low rate of accuracy."</p>
+
+      <p>This is the company behind ChatGPT, and it still couldn't build a classifier it wanted to keep running.</p>
+
+      <p>The launch post already warned, "Our classifier is not fully reliable." The same post said the tool was unreliable on short texts. Within six months, the tool was gone. You can read the launch post and the update together on <a href="https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/" target="_blank" rel="noopener">OpenAI's page</a>.</p>
+
+      <h2 id="why-do-ai-detectors-flag-human-writing">Why do AI detectors flag human writing?</h2>
+
+      <p>Most GPT detectors, the study below explains, measure how predictable a text is, so they can flag human writing that reads as predictable, and some writers produce more predictable text than others. The study was published in *Patterns* in 2023 by a Stanford team including Weixin Liang and James Zou, titled "<a href="https://doi.org/10.1016/j.patter.2023.100779" target="_blank" rel="noopener">GPT detectors are biased</a> against non-native English writers."</p>
+
+      <p>The researchers ran seven detectors on two sets of essays, all written by people. One set was 91 TOEFL essays by non-native English writers. The other was 88 essays by US eighth graders.</p>
+
+      <p>In the paper's words, the detectors "accurately classified the US student essays". On the TOEFL essays, the average false positive rate was 61.3%. At least one detector flagged 97.8% of them as AI-generated, and all seven agreed on 19.8% of them.</p>
+
+      <p>The team then asked ChatGPT to improve the word choices in the TOEFL essays so they sounded more like a native speaker. The false positive rate dropped from 61.3% to 11.6%. Richer vocabulary made the essays look more human to the detectors.</p>
+
+      <p>In the paper, the authors "strongly caution against the use of GPT detectors in evaluative or educational settings, particularly when assessing the work of non-native English speakers."</p>
+
+      <p>If your team writes in English as a second language, that's a risk worth weighing, though the study tested essays, not company content.</p>
+
+      <h2 id="can-edited-ai-text-get-past-a-detector">Can edited AI text get past a detector?</h2>
+
+      <p>It can. In the Weber-Wulff test below, the detectors did worse on AI text after manual editing or machine paraphrasing. That's the other half of the accuracy problem: a detector that misses edited text can't show that a text is free of AI either.</p>
+
+      <p>The Weber-Wulff team tested this directly. They ran AI texts through manual edits and online paraphrasing tools, then checked whether the detectors still caught them. They called these changes obfuscation, and they found that it lowered detection.</p>
+
+      <p>A careful person who rewrites an AI draft can lower the score. A careful person who never used AI can still be flagged. The score follows the surface of the text, and a surface is easy to change.</p>
+
+      <p>So if a detector passes your text, it hasn't proved the text is your own work. If it flags your text, it hasn't proved the opposite.</p>
+
+      <h2 id="what-do-the-companies-behind-ai-detectors-say">What do the companies behind AI detectors say?</h2>
+
+      <p>The companies behind AI detectors warn, in their own help pages and notes, against treating their scores as proof.</p>
+
+      <p>Turnitin's <a href="https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report" target="_blank" rel="noopener">AI Writing Report guide</a> warns that the score "should not be used as the sole basis for adverse actions against a student." Its reason: the model "may misidentify human-written, AI-generated, and AI-paraphrased text."</p>
+
+      <p>The table below puts those statements side by side, with the regulator's action against one vendor's accuracy claim.</p>
+
+      <div class="tbl card"><table>
+      <thead><tr><th scope="col">Who</th><th scope="col">What they say about accuracy</th><th scope="col">Where</th></tr></thead>
+      <tbody>
+      <tr><td>Turnitin</td><td data-label="What they say about accuracy">"may not always be accurate"</td><td data-label="Where">Its AI Writing Report guide</td></tr>
+      <tr><td>Turnitin</td><td data-label="What they say about accuracy">"a higher incidence of false positives when the percentage is between 0 and 19"</td><td data-label="Where">The same guide</td></tr>
+      <tr><td>OpenAI</td><td data-label="What they say about accuracy">"Our classifier is not fully reliable"; withdrawn for "low rate of accuracy"</td><td data-label="Where">Its classifier page, 2023</td></tr>
+      <tr><td>FTC, about Workado</td><td data-label="What they say about accuracy">Workado promoted its AI Content Detector as "98 percent" accurate; the FTC alleged independent testing, which the release doesn't name, showed 53 percent on general-purpose content</td><td data-label="Where">FTC press release, April 28, 2025</td></tr>
+      </tbody></table></div>
+
+      <p>The FTC case is worth knowing if you buy a detector for a team. The <a href="https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-order-requires-workado-back-artificial-intelligence-detection-claims" target="_blank" rel="noopener">FTC's order</a> requires Workado to stop advertising the accuracy of its AI detection products unless it keeps "competent and reliable evidence" for the claim.</p>
+
+      <p>Chris Mufarrige, Director of the FTC's Bureau of Consumer Protection, said "the product did no better than a coin toss." These are the FTC's allegations, announced with a proposed order in April 2025, not a court's finding.</p>
+
+      <h2 id="is-a-20-ai-score-bad">Is a 20% AI score bad?</h2>
+
+      <p>A 20% AI score isn't proof of anything on its own. It sits just above the range Turnitin treats as too unreliable to show.</p>
+
+      <p>Its guide says its testing found "a higher incidence of false positives when the percentage is between 0 and 19." For reports made since July 8, 2024, Turnitin doesn't attribute a score or highlights between 1% and 19%. It shows an asterisk (*%) instead.</p>
+
+      <p>That line is Turnitin's, and it applies to Turnitin's model. Different detectors use different models and different cut-offs, so a number from one tool doesn't carry over to another. The 22% on my own writing came from one detector, and it says nothing about what another tool would have shown.</p>
+
+      <p>What a score never tells you is whether the content worked for the people it was written for. If you publish on LinkedIn, your post analytics answer part of that: <a href="/linkedin-impressions">saves and sends</a>, read next to impressions, show whether anyone kept a post or passed it on.</p>
+
+      <h2 id="why-did-vanderbilt-turn-off-turnitins-ai-detector">Why did Vanderbilt turn off Turnitin's AI detector?</h2>
+
+      <p>Vanderbilt University turned off Turnitin's AI detector because even a small false positive rate could wrongly flag many students at its scale.</p>
+
+      <p>On August 16, 2023, Vanderbilt <a href="https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/" target="_blank" rel="noopener">announced</a> it had decided "to disable Turnitin's AI detection tool for the foreseeable future." Its reasoning was arithmetic. At launch, Turnitin claimed a 1% false positive rate. Vanderbilt had submitted 75,000 papers to Turnitin in 2022. At that rate, "around 750 student papers could have been incorrectly labeled as having some of it written by AI."</p>
+
+      <p>Vanderbilt also pointed to the bias against non-native English speakers, and to the lack of insight into how the tool works. The feature had been switched on for customers "with less than 24-hour advance notice."</p>
+
+      <p>MIT Sloan's teaching technology team went further in the title of its guide: <a href="https://mitsloanedtech.mit.edu/ai/teach/ai-detectors-dont-work/" target="_blank" rel="noopener">AI Detectors Don't Work</a>. It says AI detection software "has high error rates and can lead instructors to falsely accuse students of misconduct."</p>
+
+      <p>The same arithmetic applies to a company. Multiply a tool's false positive rate by the number of human-written posts you check, and you get a rough estimate of how many it could wrongly flag, if that rate held for your posts. The essay studies cited here did not measure a false positive rate for company posts.</p>
+
+      <h2 id="can-watermarks-show-that-ai-wrote-a-text">Can watermarks show that AI wrote a text?</h2>
+
+      <p>A watermark can show that a text came from one specific AI model, if that model added the watermark when it wrote the text. That's a narrower question than whether any AI wrote it.</p>
+
+      <p>Google DeepMind published its approach, SynthID-Text, in <a href="https://www.nature.com/articles/s41586-024-08025-4" target="_blank" rel="noopener">Nature</a> on October 23, 2024. The method changes how the model picks words during generation. That leaves "a statistical signature" that can later "be measured to determine whether the text was indeed generated by the watermarked LLM."</p>
+
+      <p>The paper says SynthID-Text has been used to watermark Gemini and Gemini Advanced. The team also reports a user feedback test over nearly 20 million responses from live Gemini interactions, which they say showed that the watermark preserved text quality.</p>
+
+      <p>A watermark works differently from a detector. A detector guesses from patterns in any text. A watermark check looks for a signal the watermarking model put there on purpose. It can't say anything about text from a model that doesn't add one, or about text a person wrote.</p>
+
+      <h2 id="how-to-use-an-ai-detector-on-your-own-writing">How to use an AI detector on your own writing</h2>
+
+      <p>Use a detector, if at all, as a prompt to reread your writing, never as a verdict on it. That's how I came to see it after my own test. <a href="https://www.linkedin.com/posts/mai-lan-khong_i-ran-my-own-writing-through-an-ai-detector-activity-7424820045404524544-nWMl" target="_blank" rel="noopener" data-post="2026-02-04">In my words</a>, "The real value is not in the pass/fail score. The value is in what gets flagged and why."</p>
+
+      <p>I also wrote that I now use AI checkers "More like a mirror, they show me where I slip into autopilot writing, where I sound like everyone else instead of myself." The flagged sentence isn't proof of AI. It can be a sign that the sentence could belong to anyone.</p>
+
+      <p>If you test your own drafts, these habits follow from the tests on this page and from my own:</p>
+
+      <ol>
+        <li>Test longer texts, since OpenAI found its own classifier "very unreliable" below 1,000 characters.</li>
+        <li>Read the flagged sentences, not the overall percentage.</li>
+        <li>Ask whether each flagged sentence carries a fact, an example or an opinion of yours.</li>
+        <li>Rewrite a sentence because it's empty, never only to lower the score.</li>
+        <li>Don't compare scores across tools, since they use different models and cut-offs.</li>
+      </ol>
+
+      <p>The fourth point matters most. The Weber-Wulff team found that paraphrasing lowers detection, so a lower score can mean the text changed on the surface and nothing else.</p>
+
+      <p>What to put into a draft so it doesn't read like AI is a separate job, and it starts before the AI writes anything. In <a href="/ai-content-systems">my content systems</a>, five files come first, and the AI writes after them.</p>
+
+      <h2 id="the-test-a-detector-cant-run">The test a detector can't run</h2>
+
+      <p>So, do AI detectors work? Not as proof. A detector score is a guess about a text, and it can be wrong in both directions.</p>
+
+      <p><a href="https://www.linkedin.com/posts/mai-lan-khong_i-ran-my-own-writing-through-an-ai-detector-activity-7424820045404524544-nWMl" target="_blank" rel="noopener" data-post="2026-02-04">I put the test</a> like this: "The real test is not whether AI detectors approve your content." "The real test is: Does this sound like something only you could say?" No detector on this page measures that. A reader who knows your work does.</p>
+
+      <p>If a detector has flagged your own writing and you'd like to compare notes, <a href="https://www.linkedin.com/in/mai-lan-khong" target="_blank" rel="noopener">Connect on LinkedIn</a>.</p>
+
+      <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+
+      <h3 id="can-an-ai-detector-prove-that-someone-used-ai">Can an AI detector prove that someone used AI?</h3>
+
+      <p>No. Turnitin warns against using its score alone to act against a student, and the published tests show detectors flag human writing too. A score can start a conversation with the writer. It can't end one.</p>
+
+      <h3 id="do-ai-detectors-work-on-short-texts">Do AI detectors work on short texts?</h3>
+
+      <p>Not reliably, by OpenAI's own finding, and Turnitin sets a minimum length before it scores a file. OpenAI said its classifier was "very unreliable" on texts below 1,000 characters. Turnitin shows no AI score unless a file has "at least 300 words of prose text in a long-form writing format." A short LinkedIn post can fall under both lines.</p>
+
+      <h3 id="why-do-different-ai-detectors-give-different-scores">Why do different AI detectors give different scores?</h3>
+
+      <p>Each detector uses its own model and cut-off, so the same text can get different labels. In the Liang study, at least one of seven detectors flagged 97.8% of the TOEFL essays as AI-generated. All seven agreed on only 19.8% of them.</p>
+
+      <h3 id="are-ai-detectors-accurate-on-machinetranslated-text">Are AI detectors accurate on machine-translated text?</h3>
+
+      <p>Less so. In the Weber-Wulff test, six of the 14 tools labeled human writing as AI, "with the risk increasing dramatically for machine-translated texts." If you draft in one language and translate into English, expect a detector to be less reliable on the result.</p>
+
+      <h3 id="should-a-team-run-every-post-through-an-ai-detector">Should a team run every post through an AI detector?</h3>
+
+      <p>The evidence on this page doesn't support using one as a gate. With a low error rate and a high volume of posts, some honest writing still gets flagged, as Vanderbilt's arithmetic on 75,000 papers showed. A colleague who knows the writer's voice can judge what no detector on this page measures: whether the post sounds like that person. Build that read into the routine from the first post <a href="/linkedin-for-teams">when your team starts posting</a>.</p>
+    </div>
+  </div>
+</section>
+</article>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="sec" style="border-top:none">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2 style="max-width:none">Say hello on LinkedIn</h2>
+      <p>Connect with me on LinkedIn and send your message there. Or write to <a href="mailto:mailankhong.biz@gmail.com" data-umami-event="Email" data-umami-event-place="contact-text">mailankhong.biz@gmail.com</a>.</p>
+      <div class="hero-actions" style="justify-content:center">
+        <a href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener" class="btn btn-solid" style="padding:14px 26px;font-size:15px" data-umami-event="Connect on LinkedIn" data-umami-event-place="contact">Connect on LinkedIn <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+        <a href="mailto:mailankhong.biz@gmail.com" class="btn btn-ghost" style="padding:14px 26px;font-size:15px" data-umami-event="Email" data-umami-event-place="contact">Email me</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-lock"><span class="mlk-mark mlk-mark--foot"><span class="mlk-init">MLK</span><span class="mlk-word">Mai-Lan Khong</span></span></div>
+        <p class="foot-tag">Mai-Lan Khong. Content engineer and published author.<br>Content Lead at <a href="https://frontal.so" target="_blank" rel="noopener">Frontal</a>.</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h4>Pages</h4>
+          <a href="/">Home</a>
+          <a href="/about-me">About</a>
+          <a href="/done-with-you">Done With You</a>
+          <a href="/done-for-you">Done For You</a>
+          <a href="/privacy">Privacy</a>
+        </div>
+        <div class="foot-col">
+          <h4>Topics</h4>
+          <a href="/ai-content-systems">AI content systems</a>
+          <a href="/b2b-content-pipeline">Content to drive B2B pipeline</a>
+          <a href="/linkedin-for-teams">LinkedIn programs for teams</a>
+        </div>
+        <div class="foot-col">
+          <h4>Contact</h4>
+          <a href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener" data-umami-event="Connect on LinkedIn" data-umami-event-place="footer">LinkedIn</a>
+          <a href="mailto:mailankhong.biz@gmail.com" data-umami-event="Email" data-umami-event-place="footer">Email</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Mai-Lan Khong · mailankhong.com</span>
+      <span>© 2026 Mai-Lan Khong. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/cursor-grid.js" defer></script>
+</body>
+</html>
