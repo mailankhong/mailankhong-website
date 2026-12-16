@@ -151,6 +151,11 @@
       "source": "/ai-detectors/",
       "destination": "/ai-detectors",
       "permanent": true
+    },
+    {
+      "source": "/content-repurposing/",
+      "destination": "/content-repurposing",
+      "permanent": true
     }
   ],
   "headers": [
