@@ -138,7 +138,8 @@
     font-family:'DM Sans',monospace; font-size:9px; letter-spacing:.8px; text-transform:uppercase; color:#fff;
     background:var(--fr-orange); border-radius:999px; padding:6px 13px;
     box-shadow:0 6px 18px rgba(236,98,53,0.30); }
-  .tw-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:26px 14px; margin-top:20px; }
+  .tw-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:26px 14px; margin-top:20px; }
+  .tw-note{ margin:26px 0 0; font-family:'DM Sans',sans-serif; font-size:12px; line-height:1.5; color:var(--text); opacity:.8; }
   .tw-card{ position:relative; aspect-ratio:1/1; border-radius:14px;
     border:2px dashed rgba(236,98,53,0.60); padding:4px; background:#FFFFFF;
     box-shadow:0 1px 2px rgba(26,22,15,0.05), 0 8px 22px rgba(90,72,120,0.09);
@@ -156,7 +157,7 @@
   @media (prefers-reduced-motion:reduce){ .tw-card{ animation:none; opacity:1; transform:none; } }
   @media (max-width:620px){ .tw-grid{ grid-template-columns:repeat(3,1fr); gap:22px 11px; }
     .tw-foll b{ font-size:11px; } .tw-foll span{ font-size:8px; } }
-  @media (max-width:420px){ .tw-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:420px){ .tw-foll{ padding:4px 9px; left:6px; } .tw-foll span{ display:none; } }
 
   /* problem cells */
   .problem-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:8px; }
@@ -341,57 +342,46 @@
         </div>
       </div>
       <div class="tw-collage in">
-        <div class="tw-collage-badge">Inside the team · 170K+ followers</div>
+        <div class="tw-collage-badge">The team · <span data-lb="profiles">12</span> profiles · <span data-lb="team">215K+</span> followers</div>
         <div class="tw-grid" id="twGrid">
-          <div class="tw-card" style="animation-delay:0ms">
-            <img src="assets/proof/team/cards/alex.webp" alt="Alex Vacca — LinkedIn profile, 69,055 followers" decoding="async" />
-            <div class="tw-foll"><b>69,055</b><span>followers</span></div>
+          <div class="tw-card" data-lb-card style="animation-delay:0ms">
+            <img src="assets/proof/team/cards/alex.webp" alt="Alex Vacca, LinkedIn profile" decoding="async" />
+            <div class="tw-foll"><b data-lb="member" data-lb-user="alex-vacca">79,220</b><span>followers</span></div>
           </div>
-          <div class="tw-card" style="animation-delay:40ms">
-            <img src="assets/proof/team/cards/ivan.webp" alt="Ivan Falco — LinkedIn profile, 23,231 followers" decoding="async" />
-            <div class="tw-foll"><b>23,231</b><span>followers</span></div>
+          <div class="tw-card" data-lb-card style="animation-delay:40ms">
+            <img src="assets/proof/team/cards/ivan.webp" alt="Ivan Falco, LinkedIn profile" decoding="async" />
+            <div class="tw-foll"><b data-lb="member" data-lb-user="ivanfalco">25,204</b><span>followers</span></div>
           </div>
-          <div class="tw-card" style="animation-delay:80ms">
-            <img src="assets/proof/team/cards/soheil.webp" alt="Soheil Saeidmehr — LinkedIn profile, 16,251 followers" decoding="async" />
-            <div class="tw-foll"><b>16,251</b><span>followers</span></div>
+          <div class="tw-card" data-lb-card style="animation-delay:80ms">
+            <img src="assets/proof/team/cards/soheil.webp" alt="Soheil Saeidmehr, LinkedIn profile" decoding="async" />
+            <div class="tw-foll"><b data-lb="member" data-lb-user="soheil-saeidmehr">18,206</b><span>followers</span></div>
           </div>
-          <div class="tw-card" style="animation-delay:120ms">
-            <img src="assets/proof/team/cards/kenny.webp" alt="Kenny Damian — LinkedIn profile, 13,838 followers" decoding="async" />
-            <div class="tw-foll"><b>13,838</b><span>followers</span></div>
+          <div class="tw-card" data-lb-card style="animation-delay:120ms">
+            <img src="assets/proof/team/cards/mailan.webp" alt="Mai-Lan Khong, LinkedIn profile" decoding="async" />
+            <div class="tw-foll"><b data-lb="member" data-lb-user="mai-lan-khong">16,328</b><span>followers</span></div>
           </div>
-          <div class="tw-card" style="animation-delay:160ms">
-            <img src="assets/proof/team/cards/mailan.webp" alt="Mai-Lan Khong — LinkedIn profile, 12,746 followers" decoding="async" />
-            <div class="tw-foll"><b>12,746</b><span>followers</span></div>
+          <div class="tw-card" data-lb-card style="animation-delay:160ms">
+            <img src="assets/proof/team/cards/kenny.webp" alt="Kenny Damian, LinkedIn profile" decoding="async" />
+            <div class="tw-foll"><b data-lb="member" data-lb-user="kenny-damian-90aba221a">15,953</b><span>followers</span></div>
           </div>
-          <div class="tw-card" style="animation-delay:200ms">
-            <img src="assets/proof/team/cards/filip.webp" alt="Filip Saračević — LinkedIn profile, 6,466 followers" decoding="async" />
-            <div class="tw-foll"><b>6,466</b><span>followers</span></div>
+          <div class="tw-card" data-lb-card style="animation-delay:200ms">
+            <img src="assets/proof/team/cards/dujam.webp" alt="Dujam Dunato, LinkedIn profile" decoding="async" />
+            <div class="tw-foll"><b data-lb="member" data-lb-user="dujam-dunato">7,718</b><span>followers</span></div>
           </div>
-          <div class="tw-card" style="animation-delay:240ms">
-            <img src="assets/proof/team/cards/juan.webp" alt="Juan Araujo — LinkedIn profile, 6,292 followers" decoding="async" />
-            <div class="tw-foll"><b>6,292</b><span>followers</span></div>
+          <div class="tw-card" data-lb-card style="animation-delay:240ms">
+            <img src="assets/proof/team/cards/filip.webp" alt="Filip Saračević, LinkedIn profile" decoding="async" />
+            <div class="tw-foll"><b data-lb="member" data-lb-user="fsaracevic">7,644</b><span>followers</span></div>
           </div>
-          <div class="tw-card" style="animation-delay:280ms">
-            <img src="assets/proof/team/cards/dujam.webp" alt="Dujam Dunato — LinkedIn profile, 6,193 followers" decoding="async" />
-            <div class="tw-foll"><b>6,193</b><span>followers</span></div>
+          <div class="tw-card" data-lb-card style="animation-delay:280ms">
+            <img src="assets/proof/team/cards/shubham.webp" alt="Shubham Sandilya, LinkedIn profile" decoding="async" />
+            <div class="tw-foll"><b data-lb="member" data-lb-user="shubhamsandilya">4,990</b><span>followers</span></div>
           </div>
-          <div class="tw-card" style="animation-delay:320ms">
-            <img src="assets/proof/team/cards/luca.webp" alt="Luca Carrese — LinkedIn profile, 5,361 followers" decoding="async" />
-            <div class="tw-foll"><b>5,361</b><span>followers</span></div>
-          </div>
-          <div class="tw-card" style="animation-delay:360ms">
-            <img src="assets/proof/team/cards/niklas.webp" alt="Niklas Rabanus — LinkedIn profile, 4,956 followers" decoding="async" />
-            <div class="tw-foll"><b>4,956</b><span>followers</span></div>
-          </div>
-          <div class="tw-card" style="animation-delay:400ms">
-            <img src="assets/proof/team/cards/shubham.webp" alt="Shubham Sandilya — LinkedIn profile, 3,928 followers" decoding="async" />
-            <div class="tw-foll"><b>3,928</b><span>followers</span></div>
-          </div>
-          <div class="tw-card" style="animation-delay:440ms">
-            <img src="assets/proof/team/cards/ansh.webp" alt="Ansh Bindal — LinkedIn profile, 3,911 followers" decoding="async" />
-            <div class="tw-foll"><b>3,911</b><span>followers</span></div>
+          <div class="tw-card" data-lb-card style="animation-delay:320ms">
+            <img src="assets/proof/team/cards/ansh.webp" alt="Ansh Bindal, LinkedIn profile" decoding="async" />
+            <div class="tw-foll"><b data-lb="member" data-lb-user="ansh-bindal">4,524</b><span>followers</span></div>
           </div>
         </div>
+        <p class="tw-note"><span data-lb="shown">9</span> of the <span data-lb="profiles">12</span> profiles shown. Counts from Frontal's team leaderboard, refreshed daily.</p>
       </div>
     </div>
   </div>
@@ -672,7 +662,7 @@
     </div>
     <div class="guide-grid reveal">
       <a class="guide-shot card" href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener" aria-label="Mai-Lan Khong on LinkedIn">
-        <img loading="lazy" decoding="async" src="assets/proof/mailan-linkedin.webp" alt="Mai-Lan Khong on LinkedIn, Content Strategist at Frontal, Favikon #2 creator worldwide, 12,385 followers" />
+        <img loading="lazy" decoding="async" src="assets/proof/mailan-linkedin.webp" alt="Mai-Lan Khong on LinkedIn, Content Strategist at Frontal, Favikon #2 creator worldwide" />
       </a>
       <div class="guide-copy">
         <p class="lead">Hi, I'm <strong>Mai-Lan Khong</strong>, Content Strategist at Frontal, trusted by 275+ tech companies. I help B2B founders turn LinkedIn into a channel that builds pipeline, and I grew my own account to Favikon's #2 creator worldwide.</p>
@@ -848,5 +838,6 @@
   window.__reveal = 1;
 </script>
 <script src="assets/js/cursor-grid.js" defer></script>
+<script src="/assets/js/team-followers.js" defer></script>
 </body>
 </html>
