@@ -7,7 +7,7 @@ const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&g
 const plain=s=>s.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().replace(/&(?:amp|lt|gt|quot|apos|#39|#x27|nbsp|rsquo|lsquo|rdquo|ldquo);/g,x=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&apos;':"'",'&#39;':"'",'&#x27;':"'",'&nbsp;':' ','&rsquo;':'’','&lsquo;':'‘','&rdquo;':'”','&ldquo;':'“'}[x]));
 const attrs=t=>Object.fromEntries([...t.matchAll(/([\w-]+)\s*=\s*(["'])(.*?)\2/gs)].map(m=>[m[1],m[3]]));
 const topics={
- 'AI & search':['ai-content-systems','ai-search-test-log','get-cited-by-chatgpt','ai-detectors','what-is-ai-slop'],
+ 'AI & search':['ai-content-systems','get-cited-by-chatgpt','ai-detectors','what-is-ai-slop'],
  'LinkedIn':['linkedin-for-teams','hiring-for-linkedin-content','write-a-linkedin-post','linkedin-impressions','linkedin-post-image-size','linkedin-post-formats','linkedin-profile-optimization','linkedin-thought-leader-ads'],
  'Content strategy':['b2b-content-pipeline','content-distribution-strategy','content-pillars','content-matrix','content-is-king','interest-media'],
  'Writing':['b2b-copywriting','newsjacking','content-repurposing']

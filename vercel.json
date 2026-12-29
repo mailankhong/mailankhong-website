@@ -68,8 +68,18 @@
       "permanent": true
     },
     {
+      "source": "/ai-search-test-log",
+      "destination": "/get-cited-by-chatgpt",
+      "permanent": true
+    },
+    {
       "source": "/ai-search-test-log/",
-      "destination": "/ai-search-test-log",
+      "destination": "/get-cited-by-chatgpt",
+      "permanent": true
+    },
+    {
+      "source": "/ai-search-test-log.html",
+      "destination": "/get-cited-by-chatgpt",
       "permanent": true
     },
     {
