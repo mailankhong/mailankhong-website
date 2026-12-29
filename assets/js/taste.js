@@ -58,7 +58,7 @@
    const dest=phase<.53?'#taste':'#intro';
    if(next.getAttribute('href')!==dest){
     next.setAttribute('href',dest);
-    next.firstChild.nodeValue=dest==='#taste'?'See the work ':'Buyer example ';
+    next.firstChild.nodeValue=dest==='#taste'?'See the work ':'How I work ';
    }
   }else q('.slogan').style.transform='';
   // Leave native scrolling intact. The buttons and swipe gestures move the same circular track.

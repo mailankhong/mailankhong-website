@@ -66,8 +66,8 @@
 .pinned section:is(#taste,#visual-art){background:transparent}
 .enriched:not(.pinned) .walk{display:none}
 .portfolio.paused *{animation-play-state:paused!important}
-.stories #intro.buyer{display:grid;grid-template-columns:40% 60%;min-height:90svh;align-items:center;overflow:hidden;background:#050505;color:#fff;padding:clamp(70px,8vw,156px) 6%;position:relative}
-.buyer .decision{max-width:29vw;z-index:1}
+.stories #intro.buyer{display:grid;grid-template-columns:40% 60%;min-height:78svh;align-items:center;overflow:hidden;background:#050505;color:#fff;padding:clamp(70px,8vw,132px) 6%;position:relative}
+.buyer .decision{max-width:35vw;z-index:1;padding-right:25px}
 .buyer .eyeline{color:#a6acb4}
 .stories .buyer h2{font-size:clamp(35px,3.55vw,72px);font-weight:420;text-wrap:balance}
 .stories .buyer p{font:410 clamp(16px,1.26vw,25px)/1.47 var(--display);letter-spacing:-.02em;color:#c5c6ca;margin-top:1.1em}
@@ -110,7 +110,9 @@ body:has(#artwork[open]){overflow:hidden}
 #artwork p{font:410 15px/1.4 var(--display);color:#d8dee8;width:0;min-width:100%;padding:14px 18px}
 @media(min-width:761px) and (prefers-reduced-motion:no-preference){
  .recording .dashes path{animation:project 4.5s linear infinite}
- .recording .needle{animation:playhead 7s ease-in-out infinite alternate}
+ .recording .editorial-pulse{animation:editorialFlow 2.8s linear infinite}
+ .recording .pulse-delay{animation-delay:-.9s}
+ .recording .pulse-output{animation-delay:-1.6s}
  .chart a.expand img{clip-path:inset(0 var(--cut,0%) 0 0)}
 }
 @media(max-width:980px){
@@ -135,7 +137,7 @@ body:has(#artwork[open]){overflow:hidden}
  .walk .rest,.walk svg{width:35px;height:35px;border-radius:6px}
  .walk svg{padding:7px}
  .stories #intro.buyer{display:flex;flex-direction:column-reverse;justify-content:center;gap:48px;padding:90px 7vw 70px;min-height:0}
- .buyer .decision{max-width:500px}
+ .buyer .decision{max-width:500px;padding-right:0}
  .buyer .recording .rig{width:75vw;max-width:480px}
  .art-body{flex-direction:column}
  .art-body:has(img+img) img{max-width:92vw;max-height:none}
@@ -160,6 +162,8 @@ body:has(#artwork[open]){overflow:hidden}
 .walk .rest[aria-label^=Play] span{width:0;height:0;border:6px solid transparent;border-left:10px solid white;margin-left:9px}
 .pinned .scrub-target{position:absolute;top:calc(var(--vh) * .93);pointer-events:none}
 .stories .buyer .stage-link:hover{background:#215442}
+.stories .buyer .stage-link:focus-visible{outline:2px solid #a9c7ec;outline-offset:4px}
+.stories .buyer .stage-link:active{transform:translateY(1px)}
 .stories .buyer .decision a{color:white}
 .art-body img{cursor:zoom-in}
 .art-body.big{display:block;overflow:auto;max-height:73svh}
@@ -187,3 +191,7 @@ html:has(.portfolio){scroll-padding-top:82px}
 .stories .outcomes h2{max-width:19ch;text-wrap:balance}
 .stories .outcomes h2 strong{margin-bottom:.09em;white-space:nowrap}
 .stories #topics .archive-link{font-size:18px}
+
+.recording .audio-label b{max-width:76%;font-size:3.2cqw}
+.recording .plane.beyond .marks,.recording .plane.gauge .marks{opacity:.63}
+@keyframes editorialFlow{from{stroke-dashoffset:170}to{stroke-dashoffset:0}}
