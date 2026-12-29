@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "echo 'Static site - bundle already in dist-orbital/, no build needed.'",
+  "buildCommand": "node scripts/build-blog.mjs",
   "installCommand": "echo 'No install needed for static deployment.'",
   "outputDirectory": ".",
   "cleanUrls": true,
@@ -155,6 +155,11 @@
     {
       "source": "/content-repurposing/",
       "destination": "/content-repurposing",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/blog",
       "permanent": true
     }
   ],

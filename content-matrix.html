@@ -92,7 +92,7 @@
 </script>
 <link rel="icon" type="image/png" href="brand_assets/Mailankhong%20Logo%20(4).png">
 <link rel="apple-touch-icon" href="brand_assets/Mailankhong%20Logo%20(4).png">
-<link rel="preload" href="assets/fonts/playfair-display/playfair-display-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/geist/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans/dm-sans-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/fonts/fonts.css" />
 <link rel="stylesheet" href="assets/css/glass-tokens.css" />
@@ -156,8 +156,10 @@
   .article .picture figcaption{ margin-top:12px; font-size:13px; color:var(--meta); }
   .article .picture figcaption a{ font-weight:600; }
 </style>
+<link rel="stylesheet" href="assets/css/editorial.css">
+<script src="assets/js/editorial.js" defer></script>
 </head>
-<body class="frontal-dark">
+<body data-layout="reading" class="frontal-dark">
 
 <div class="bg" aria-hidden="true">
   <div class="mesh"></div><div class="grid"></div><div class="spot"></div><div class="grain"></div><div class="vig"></div>
@@ -166,16 +168,18 @@
 <!-- ===== NAV ===== -->
 <header class="nav">
   <div class="wrap nav-inner">
-    <a href="/" class="brand-lock" aria-label="Mai-Lan Khong, home"><span class="mlk-mark"><span class="mlk-init">MLK</span><span class="mlk-word">Mai-Lan Khong</span></span></a>
-    <nav class="nav-links">
+    <a href="/" class="brand-lock" aria-label="Mai-Lan Khong, home"><span class="mlk-mark"><svg class="sigil" viewBox="0 0 34 24" aria-hidden="true" fill="currentColor"><path d="M1 22V2l10 10v10zm11 0V2l10 10v10zm11 0V12L33 2v20z"/></svg><span class="mlk-word">Mai-Lan Khong</span></span></a>
+    <nav class="nav-links" id="sections" aria-label="Main">
       <a href="/#build">What I build</a>
+      <a class="nav-link" href="/blog">Blog</a>
       <a href="/#proof">Proof</a>
       <a href="/about-me">About</a>
     </nav>
-    <div class="nav-cta">
-      <a href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener" class="btn btn-solid" data-umami-event="Connect on LinkedIn" data-umami-event-place="nav">Connect on LinkedIn <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+    <div class="nav-cta"><a class="email-link" href="mailto:mailankhong.biz@gmail.com" data-umami-event="Email" data-umami-event-place="nav">Email me</a>
+      <a href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener" class="btn btn-solid" data-umami-event="Connect on LinkedIn" data-umami-event-place="nav"><span class="connect-word">Connect on </span>LinkedIn <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
     </div>
   </div>
+<button class="menu-switch" type="button" aria-expanded="false" aria-label="Menu" aria-controls="sections"><span></span><span></span></button>
 </header>
 
 <main>
@@ -199,6 +203,7 @@
 <!-- ===== ARTICLE ===== -->
 <section class="sec">
   <div class="wrap">
+    <details class="contents"><summary>On this page</summary><nav aria-label="On this page"><a href="#key-takeaways">Key takeaways</a><a href="#what-is-a-content-matrix">What is a content matrix?</a><a href="#where-did-the-content-marketing-matrix-come-from">Where did the content marketing matrix come from?</a><a href="#what-are-the-two-axes-of-a-content-marketing-matrix">What are the two axes of a content marketing matrix?</a><a href="#what-are-the-four-quadrants">What are the four quadrants?</a><a href="#how-do-you-build-a-content-matrix">How do you build a content matrix?</a><a href="#how-do-i-use-a-content-matrix-to-plan-a-month-of-linkedin-posts">How do I use a content matrix to plan a month of LinkedIn posts?</a><a href="#who-is-each-post-in-the-matrix-for">Who is each post in the matrix for?</a><a href="#how-is-the-matrix-different-from-pillars-and-a-calendar">How is the matrix different from pillars and a calendar?</a><a href="#how-do-you-keep-the-grid-up-to-date">How do you keep the grid up to date?</a><a href="#start-with-the-posts-you-already-have">Start with the posts you already have</a><a href="#frequently-asked-questions">Frequently asked questions</a></nav></details>
     <div class="article">
       <figure class="cover">
         <img src="assets/articles/content-matrix/cover.webp" alt="A grid of tiles, some holding objects, two left empty." width="1536" height="800" loading="lazy" decoding="async" />
@@ -438,12 +443,13 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <div class="foot-lock"><span class="mlk-mark mlk-mark--foot"><span class="mlk-init">MLK</span><span class="mlk-word">Mai-Lan Khong</span></span></div>
+        <div class="foot-lock"><span class="mlk-mark mlk-mark--foot"><svg class="sigil" viewBox="0 0 34 24" aria-hidden="true" fill="currentColor"><path d="M1 22V2l10 10v10zm11 0V2l10 10v10zm11 0V12L33 2v20z"/></svg><span class="mlk-word">Mai-Lan Khong</span></span></div>
         <p class="foot-tag">Mai-Lan Khong. Content engineer and published author.<br>Content Lead at <a href="https://frontal.so" target="_blank" rel="noopener">Frontal</a>.</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h4>Pages</h4>
+          <a href="/blog">Blog</a>
           <a href="/">Home</a>
           <a href="/about-me">About</a>
           <a href="/done-with-you">Done With You</a>
@@ -470,6 +476,6 @@
   </div>
 </footer>
 
-<script src="assets/js/cursor-grid.js" defer></script>
+
 </body>
 </html>

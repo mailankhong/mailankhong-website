@@ -28,11 +28,11 @@
 <meta name="keywords" content="done-for-you LinkedIn, LinkedIn content for founders, LinkedIn ghostwriting, B2B LinkedIn marketing, LinkedIn growth, LinkedIn management" />
 <link rel="icon" type="image/png" href="brand_assets/Mailankhong%20Logo%20(4).png">
   <link rel="apple-touch-icon" href="brand_assets/Mailankhong%20Logo%20(4).png">
-<link rel="preload" href="assets/fonts/playfair-display/playfair-display-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/geist/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans/dm-sans-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/fonts/fonts.css" />
 <link rel="stylesheet" href="assets/css/glass-tokens.css" />
-<script src="https://unpkg.com/@phosphor-icons/web@2.1.1" defer></script>
+
 <link rel="stylesheet" href="assets/css/site.css" />
 <style>
   /* ===== DFY hero: full-bleed floating post wall (big cards, blurred/faded left) ===== */
@@ -171,8 +171,13 @@
   }
   @media (prefers-reduced-motion:reduce){ .pw-col,.orb-spin,.on-card{ animation:none !important; } .orb-core::before{ animation:none !important; } }
 </style>
+<link rel="stylesheet" href="assets/css/editorial.css">
+<script src="assets/js/editorial.js" defer></script>
+<link rel="stylesheet" href="assets/css/roster.css">
+<link rel="stylesheet" href="assets/css/journey.css">
+<script src="assets/js/journey.js" defer></script>
 </head>
-<body class="frontal-dark">
+<body data-layout="service" class="frontal-dark">
 
 <div class="bg" aria-hidden="true">
   <div class="mesh"></div><div class="grid"></div><div class="spot"></div><div class="grain"></div><div class="vig"></div>
@@ -181,19 +186,21 @@
 <!-- ===== NAV ===== -->
 <header class="nav">
   <div class="wrap nav-inner">
-    <a href="/" class="brand-lock" aria-label="Mai-Lan Khong, in partnership with Frontal"><span class="mlk-mark"><span class="mlk-init">MLK</span><span class="mlk-word">Mai-Lan Khong</span></span><span class="brand-sep">&times;</span><img class="fr-logo" src="assets/logos/official/frontal-logo-on-light.svg" alt="Frontal" /></a>
-    <nav class="nav-links">
+    <a href="/" class="brand-lock" aria-label="Mai-Lan Khong, in partnership with Frontal"><span class="mlk-mark"><svg class="sigil" viewBox="0 0 34 24" aria-hidden="true" fill="currentColor"><path d="M1 22V2l10 10v10zm11 0V2l10 10v10zm11 0V12L33 2v20z"/></svg><span class="mlk-word">Mai-Lan Khong</span></span><span class="brand-sep">&times;</span><img class="fr-logo" src="assets/logos/official/frontal-logo-on-light.svg?v=24" alt="Frontal" /></a>
+    <nav class="nav-links" id="sections" aria-label="Main">
       <a href="#why">Why a system</a>
       <a href="#parts">The four parts</a>
       <a href="#included">What's included</a>
       <a href="#fit">Best fit</a>
       <a href="#faq">FAQ</a>
+      <a href="/blog">Blog</a>
       <a href="/about-me">About</a>
     </nav>
     <div class="nav-cta">
       <a href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener" class="btn btn-solid">Talk to Mai-Lan <i class="ph ph-arrow-right"></i></a>
     </div>
   </div>
+<button class="menu-switch" type="button" aria-expanded="false" aria-label="Menu" aria-controls="sections"><span></span><span></span></button>
 </header>
 
 <!-- ===== HERO ===== -->
@@ -202,7 +209,7 @@
     <div class="hero-left">
       <span class="eyebrow">Done-for-you LinkedIn content</span>
       <h1 class="">The LinkedIn Growth <span class="orange">Engine</span></h1>
-      <p class="lead">We run your LinkedIn end to end: posts in your voice, daily engagement, and audience growth, under your name. You get the reach and the inbound. We do the work.</p>
+      <p class="lead">Tell us about a deal you won or a problem you solved for a customer. We turn those conversations into 16 LinkedIn posts a month, handle the design and help you reach the right people. You approve every post.</p>
       <div class="hero-actions">
         <a href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener" class="btn btn-solid">Talk to Mai-Lan <i class="ph ph-arrow-right"></i></a>
         <a href="#why" class="btn btn-ghost">See how it works</a>
@@ -299,7 +306,7 @@
     <div class="deep">
       <span class="eyebrow reveal">Part 01 · Content &amp; Authority</span>
       <h2 class="reveal">The content is the hard part.<br>So we engineered it.</h2>
-      <p class="lead reveal">Average is free now. Standing out is not. Every post runs through the same engine that shipped 581 posts across 24 experts: research, your voice, and a quality bar, before it goes out.</p>
+      <p class="lead reveal">Average is free now. Standing out is not. Every post goes through the same process our team uses: research, your voice, and a quality bar, before it goes out.</p>
       <div class="orbital reveal" id="orbital">
         <div class="orb-orbit"></div><div class="orb-orbit two"></div>
         <div class="orb-core" id="orbCore"><span class="oc-l">The engine</span><span class="oc-t">One<br>system</span></div>
@@ -477,18 +484,14 @@
     <div class="sec-head">
       <div>
         <span class="eyebrow">Meet your guide</span>
-        <h2 style="max-width:15ch;margin-top:14px">The operator behind the system.</h2>
+        <h2 style="max-width:15ch;margin-top:14px">Hi, I’m Mai-Lan.</h2>
       </div>
       <div class="sec-num">MEET MAI-LAN</div>
     </div>
     <div class="guide-grid reveal">
-      <a class="guide-shot card" href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener" aria-label="Mai-Lan Khong on LinkedIn">
-        <img style="height:auto" width="1336" height="744" loading="lazy" decoding="async" src="assets/proof/mailan-linkedin.webp" alt="Mai-Lan Khong on LinkedIn, Content Strategist at Frontal, Favikon #2 creator worldwide" />
-      </a>
-      <div class="guide-copy">
-        <p class="lead">Hi, I'm <strong>Mai-Lan Khong</strong>, Content Strategist at Frontal, trusted by 275+ tech companies. I help B2B founders turn LinkedIn into a channel that builds pipeline, and I grew my own account to Favikon's #2 creator worldwide.</p>
-        <p>Whether we build the engine with your team or run it for you, you are working with an operator who has done it in the open, not a template.</p>
-        <div class="guide-actions">
+      <a class="mai-profile real" href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener"><img class="capture" src="assets/headers/mai-lan-khong.png" alt="Mai-Lan Khong on LinkedIn. I build AI content systems for B2B founders and teams | Content built to feed pipeline | Lead Content @ Frontal | Published author" width="2376" height="1113" loading="lazy" decoding="async"><span class="visit">View on LinkedIn ↗</span></a>
+      <div class="guide-copy"><p class="lead">I’m the Content Lead at Frontal. I built the LinkedIn program our own team uses.</p><p>I’ll work with you on the interviews, the drafts and the decisions about what goes out under your name.</p>
+<div class="guide-actions">
           <a href="https://www.linkedin.com/in/mai-lan-khong/" target="_blank" rel="noopener" class="btn btn-solid">Talk to Mai-Lan <i class="ph ph-arrow-right"></i></a>
           <a href="/about-me" class="btn btn-ghost">About Mai-Lan</a>
         </div>
@@ -512,12 +515,13 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <div class="foot-lock"><span class="mlk-mark mlk-mark--foot"><span class="mlk-init">MLK</span><span class="mlk-word">Mai-Lan Khong</span></span><span class="brand-sep">&times;</span><img loading="lazy" decoding="async" class="foot-logo" src="assets/logos/official/frontal-logo-on-light.svg" alt="Frontal" /></div>
+        <div class="foot-lock"><span class="mlk-mark mlk-mark--foot"><svg class="sigil" viewBox="0 0 34 24" aria-hidden="true" fill="currentColor"><path d="M1 22V2l10 10v10zm11 0V2l10 10v10zm11 0V12L33 2v20z"/></svg><span class="mlk-word">Mai-Lan Khong</span></span><span class="brand-sep">&times;</span><img loading="lazy" decoding="async" class="foot-logo" src="assets/logos/official/frontal-logo-on-light.svg?v=24" alt="Frontal" /></div>
         <p class="foot-tag">Done-for-you LinkedIn content for B2B founders. We grow your reach, your audience, and your inbound, under your name.</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h4>The engine</h4>
+          <a href="/blog">Blog</a>
           <a href="#why">Why a system</a>
           <a href="#parts">The four parts</a>
           <a href="#included">What's included</a>
@@ -593,6 +597,6 @@
   });
   window.__reveal = 1;
 </script>
-<script src="assets/js/cursor-grid.js" defer></script>
+
 </body>
 </html>
