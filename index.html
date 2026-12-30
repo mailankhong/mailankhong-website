@@ -68,6 +68,8 @@
 <script src="assets/js/journey.js" defer></script>
 <link rel="stylesheet" href="assets/css/taste.css">
 <script src="assets/js/taste.js" defer></script>
+<link rel="stylesheet" href="assets/css/idea-loop.css">
+<script src="assets/js/idea-loop.js" defer></script>
 </head>
 <body data-layout="home" class="frontal-dark">
 <header class="nav">
@@ -222,9 +224,28 @@
   </div>
  </div>
 </section>
-<section class="chapter">
+<section class="chapter" id="idea-loop">
  <div class="spread reverse">
- <figure><a class="expand" href="assets/stories/ideas.jpg" aria-label="Enlarge image. Two sources for new posts. Buyer questions and saved research meet notes from calls, drafts and experiments."><img width="1536" height="1536" src="assets/stories/ideas.jpg" loading="lazy" decoding="async" alt="Two sources for new posts. Buyer questions and saved research meet notes from calls, drafts and experiments."><span aria-hidden="true">⤢</span></a><figcaption><a class="source" href="https://www.linkedin.com/posts/mai-lan-khong_how-i-built-an-infinite-content-idea-engine-activity-7497586028120145920-8Lrm" target="_blank" rel="noopener" data-post="2026-08-24">Read the post behind this diagram <span aria-hidden="true">↗</span></a></figcaption></figure>
+ <figure class="idea-loop-figure">
+  <div class="idea-loop-stage" data-active="false">
+   <div class="idea-loop-stack">
+    <div class="idea-loop-sheet" aria-hidden="true"></div><div class="idea-loop-sheet" aria-hidden="true"></div><div class="idea-loop-sheet" aria-hidden="true"></div>
+    <div class="idea-loop-panel" role="group" aria-label="External and internal sources continuously inform what you publish; publishing creates new questions and ideas.">
+     <svg class="idea-loop-map" viewBox="0 0 1000 800" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs><path id="idea-loop-path" d="M500 400 C442 400 458 72 250 72 C115 72 36 198 36 400 C36 602 115 728 250 728 C458 728 442 400 500 400 C558 400 542 72 750 72 C885 72 964 198 964 400 C964 602 885 728 750 728 C542 728 558 400 500 400 Z" pathLength="1000"/><linearGradient id="loop-track-gradient"><stop offset="0" stop-color="#f3b374"/><stop offset=".48" stop-color="#dce7f6"/><stop offset="1" stop-color="#a5ccfd"/></linearGradient></defs>
+      <g fill="none" stroke="#b0c1d9" stroke-opacity=".30" stroke-width="1" stroke-dasharray="3 7"><path d="M50 54H950M50 746H950M500 57V743"/><circle cx="50" cy="54" r="10"/><circle cx="950" cy="54" r="10"/><circle cx="50" cy="746" r="10"/><circle cx="950" cy="746" r="10"/></g>
+      <g stroke="#a8bed7" stroke-opacity=".5" stroke-width="1"><path d="M44 54h12m-6 -6v12M944 54h12m-6 -6v12M44 746h12m-6 -6v12M944 746h12m-6 -6v12"/></g>
+      <use href="#idea-loop-path" class="loop-halo"/><use href="#idea-loop-path" class="loop-base"/><use href="#idea-loop-path" class="loop-pulse warm"/><use href="#idea-loop-path" class="loop-pulse cool"/><use href="#idea-loop-path" class="loop-pulse loop-pulse-tip warm"/><use href="#idea-loop-path" class="loop-pulse loop-pulse-tip cool"/>
+     </svg>
+     <div class="idea-loop-group external"><h3>External</h3><ul><li>Reference creators</li><li>Breakout social posts</li><li>Communities &amp; debates</li><li>Podcasts &amp; long-form video</li><li>Newsletters &amp; essays</li><li>Search &amp; industry research</li></ul></div>
+     <div class="idea-loop-group internal"><h3>Internal</h3><ul><li>Call &amp; meeting transcripts</li><li>Buyer questions &amp; objections</li><li>Published posts &amp; reader replies</li><li>Approved client results</li><li>Firsthand work &amp; experiments</li><li>Personal stories &amp; voice notes</li></ul></div>
+     <div class="idea-loop-output">What you<br>publish</div>
+    </div>
+   </div>
+   <button class="idea-loop-pause" type="button" title="Pause loop animation" aria-label="Pause loop animation" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="pause-mark" d="M6 4h3v12H6zM11 4h3v12h-3z"/><path class="play-mark" d="M6 3.5 16 10 6 16.5z"/></svg></button>
+  </div>
+  <figcaption><a class="source" href="https://www.linkedin.com/posts/mai-lan-khong_how-i-built-an-infinite-content-idea-engine-activity-7497586028120145920-8Lrm" target="_blank" rel="noopener" data-post="2026-08-24">Read the post behind this diagram <span aria-hidden="true">↗</span></a></figcaption>
+ </figure>
  <div class="words">
   <span class="kicker">Behind the posts</span><h2>Everything looks postable at 11 pm.</h2>
   <p>That’s when I used to get around to my own ideas, after I’d finished everyone else’s work. I was tired. My standards were very flexible.</p>
