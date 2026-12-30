@@ -63,3 +63,10 @@
 
 @media (hover:hover) and (pointer:fine){.idea-source:hover{background:#23313eaa;border-color:#bfdbed7a;box-shadow:0 0 19px #c5ddf015;transform:translateY(-3px)}}
 @media (hover:none) and (pointer:coarse){.idea-source:focus-visible,.idea-source[aria-pressed="true"]{transform:none}}
+
+/* Semantic source lists and reading order preserve the existing visual layout. */
+.idea-source-grid{list-style:none;padding:0;margin:0}
+.idea-source-grid>li{display:grid;min-width:0;min-height:0;margin:0;padding:0;list-style:none}
+.stories #idea-loop .words p a{color:inherit;text-decoration:underline;text-decoration-color:#79899c;text-underline-offset:3px}
+.stories #idea-loop .words p a:hover{color:white;text-decoration-color:currentColor}
+@media(min-width:901px){.stories #idea-loop .idea-loop-figure{order:-1}}
