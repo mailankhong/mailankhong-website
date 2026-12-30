@@ -1,15 +1,15 @@
 (() => {
-  const stage=document.querySelector('.idea-loop-stage');
-  if(!stage)return;
-  const button=stage.querySelector('.idea-loop-pause');
-  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
-  const desktop=matchMedia('(min-width:761px) and (hover:hover) and (pointer:fine)');
-  let visible=false,paused=false,raf=0;
-  function sync(){stage.dataset.active=String(visible&&!document.hidden&&!reduce.matches);button.hidden=reduce.matches;stage.classList.toggle('is-paused',paused);button.setAttribute('aria-pressed',String(paused));button.setAttribute('aria-label',paused?'Resume loop animation':'Pause loop animation');button.title=button.getAttribute('aria-label')}
-  if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()},{threshold:.05}).observe(stage);else{visible=true;sync()}
-  button.addEventListener('click',()=>{paused=!paused;sync()});
-  function reset(){stage.style.setProperty('--loop-x','0deg');stage.style.setProperty('--loop-y','0deg');stage.style.setProperty('--loop-depth','1')}
-  stage.addEventListener('pointermove',ev=>{if(!desktop.matches||reduce.matches)return;const rect=stage.getBoundingClientRect();const x=(ev.clientX-rect.left)/rect.width-.5,y=(ev.clientY-rect.top)/rect.height-.5;cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{stage.style.setProperty('--loop-x',(-y*9)+'deg');stage.style.setProperty('--loop-y',(x*13)+'deg');stage.style.setProperty('--loop-depth',String(1+Math.abs(x)*.4))})});
-  stage.addEventListener('pointerleave',()=>{cancelAnimationFrame(raf);reset()});
-  desktop.addEventListener('change',reset);reduce.addEventListener('change',()=>{reset();sync()});document.addEventListener('visibilitychange',sync);sync();
+ const stage=document.querySelector('.idea-loop-stage');if(!stage)return;
+ const rig=stage.querySelector('.idea-loop-rig'),controls=[...stage.querySelectorAll('.idea-source')],button=stage.querySelector('.loop-control');
+ const mobileTitle=document.querySelector('.mobile-readout span');const title=stage.querySelector('.output-title'),caption=stage.querySelector('.output-caption'),viz=stage.querySelector('.output-viz'),result=stage.querySelector('.idea-output-card');
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)'),mobile=matchMedia('(max-width:560px)'),fine=matchMedia('(hover:hover) and (pointer:fine)');
+ let baseTurn=0,depth=.9,pointerX=0;let active=false,paused=false,frame=0,selected=controls.findIndex(x=>x.getAttribute('aria-pressed')==='true');if(selected<0)selected=0;
+ function choose(i){const c=controls[i];if(!c)return;selected=i;controls.forEach((v,n)=>v.setAttribute('aria-pressed',String(n===selected)));title.textContent=c.dataset.angle;if(mobileTitle)mobileTitle.textContent=c.dataset.angle;caption.textContent=c.dataset.signal;viz.dataset.viz=c.dataset.viz;result.dataset.selected=c.dataset.key;stage.querySelectorAll('.source-connector').forEach(p=>p.classList.toggle('active',p.dataset.key===c.dataset.key))}
+ function sync(){stage.dataset.active=String(active&&!document.hidden&&!reduce.matches);button.hidden=reduce.matches;stage.classList.toggle('is-paused',paused);button.setAttribute('aria-pressed',String(paused));button.setAttribute('aria-label',paused?'Resume loop animation':'Pause loop animation');button.title=button.getAttribute('aria-label')}
+ function alignOutput(){stage.style.setProperty('--output-x',String(-Math.sin((baseTurn+pointerX)*Math.PI/180)*30*depth)+'px')}
+ function layout(){frame=0;const r=stage.getBoundingClientRect(),vh=innerHeight;active=r.bottom>0&&r.top<vh;sync();if(!active||reduce.matches)return;const t=Math.max(0,Math.min(1,(vh-r.top)/(vh+r.height))),q=t*t*(3-2*t);const turn=mobile.matches?-7+q*12:-52+q*90;const pitch=mobile.matches?-2:-12+q*6;const roll=mobile.matches?0.8:5-q*5;const spread=mobile.matches?.24+.26*Math.sin(Math.PI*t):.25+1.0*Math.sin(Math.PI*t);baseTurn=turn;depth=spread;alignOutput();stage.style.setProperty('--turn',turn+'deg');stage.style.setProperty('--pitch',pitch+'deg');stage.style.setProperty('--roll',roll+'deg');stage.style.setProperty('--spread',String(spread))}
+ function schedule(){if(!frame)frame=requestAnimationFrame(layout)}
+ for(const c of controls){const i=controls.indexOf(c);c.addEventListener('click',()=>choose(i));c.addEventListener('pointerup',ev=>{if(ev.pointerType==='touch')choose(i)});c.addEventListener('focus',()=>choose(i));c.addEventListener('pointerenter',()=>{if(fine.matches)choose(i)})}
+ stage.addEventListener('pointermove',ev=>{if(!fine.matches||reduce.matches||mobile.matches)return;const r=stage.getBoundingClientRect();const x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;pointerX=x*14;alignOutput();stage.style.setProperty('--pointer-x',pointerX+'deg');stage.style.setProperty('--pointer-y',(-y*10)+'deg')});stage.addEventListener('pointerleave',()=>{pointerX=0;alignOutput();stage.style.setProperty('--pointer-x','0deg');stage.style.setProperty('--pointer-y','0deg')});
+ button.addEventListener('click',()=>{paused=!paused;sync()});addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);document.addEventListener('visibilitychange',schedule);reduce.addEventListener('change',schedule);mobile.addEventListener('change',schedule);choose(selected);schedule();
 })();
