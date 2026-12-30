@@ -93,7 +93,7 @@
 .browse-team button{background:#fff;color:#161616;border-color:#aaa}
 .browse-team button:hover{background:#eee}
 .stories .live-team .roster{display:flex;overflow-x:auto;gap:19px;padding:12px 2px 27px;scroll-snap-type:x mandatory;width:100%;max-width:none;margin:18px 0 0;scrollbar-width:thin}
-.live-team .roster .member{flex:0 0 calc((100% - 38px)/3);scroll-snap-align:start}
+.live-team .roster .member{flex:0 0 calc((100% - 38px)/3);scroll-snap-align:start;opacity:1;translate:none}
 .stories .live-team .roster .crop{aspect-ratio:auto}
 .stories .live-team .roster .crop img.capture{height:auto;aspect-ratio:auto}
 .stories .live-team .board-source{margin-top:14px}
